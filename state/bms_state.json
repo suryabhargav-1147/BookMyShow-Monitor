@@ -1,17 +1,17 @@
 {
  "city": "hyderabad",
- "detail": "Booking open in Hyderabad (4 venues) but nothing matches your filters yet",
+ "detail": "Booking open in Hyderabad (36 venues) but nothing matches your filters yet",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
   "dates": {
-   "20261218": "BOOKABLE",
    "20261219": "BOOKABLE",
    "20261220": "BOOKABLE",
    "20261221": "BOOKABLE",
    "20261222": "BOOKABLE",
    "20261223": "BOOKABLE",
-   "20261224": "NOT_OPEN"
+   "20261224": "NOT_OPEN",
+   "20261225": "NOT_OPEN"
   },
   "shows": {}
  },
