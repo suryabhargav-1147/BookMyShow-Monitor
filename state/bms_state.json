@@ -1,20 +1,20 @@
 {
  "city": "hyderabad",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "Booking open in Hyderabad (19 venues) but nothing matches your filters yet",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
   "dates": {
-   "20261223": "BOOKABLE",
    "20261224": "BOOKABLE",
    "20261225": "BOOKABLE",
    "20261226": "BOOKABLE",
    "20261227": "BOOKABLE",
    "20261228": "NOT_OPEN",
-   "20261229": "NOT_OPEN"
+   "20261229": "NOT_OPEN",
+   "20261230": "NOT_OPEN"
   },
   "shows": {}
  },
- "status": "blocked",
+ "status": "not_open",
  "theatre": "ALLU Cinemas: Kokapet"
 }
